@@ -1,0 +1,68 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Full Stack Web Development",
+      "instructor": "John Doe",
+      "category": "Web Development",
+      "price": 49,
+      "rating": 4.7,
+      "image": "image/fullstack.png",
+      "lessons": [
+        {
+          "title": "Introduction to HTML",
+          "duration": "10 min",
+          "video": "video/video1.mp4"
+        },
+        {
+          "title": "CSS Basics",
+          "duration": "15 min",
+          "video": "video/video1.mp4"
+        }
+       
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Data Science with Python",
+      "instructor": "Emily Smith",
+      "category": "Data Science",
+      "price": 149.99,
+      "rating": 4.8,
+      "image": "image/pythondatascience.jfif",
+      "description": "Master data analysis, visualization, and machine learning using Python.",
+      "lessons": [
+        {
+          "title": "Introduction to Data Science",
+          "duration": "15:20"
+        },
+        {
+          "title": "Python for Data Analysis",
+          "duration": "18:45"
+        }
+        
+      ]
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Design Basics",
+      "instructor": "Michael Lee",
+      "category": "Design",
+      "price": 99.99,
+      "rating": 4.5,
+      "image": "image/uiux.png",
+      "description": "Learn the fundamentals of user interface and user experience design.",
+      "lessons": [
+        {
+          "title": "Principles of Design",
+          "duration": "10:15"
+        },
+        {
+          "title": "Color Theory & Typography",
+          "duration": "14:40"
+        }
+       
+      ]
+    }
+  ]
+}

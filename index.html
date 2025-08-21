@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    #welcome-message {
+      margin-left: 8px;
+      font-weight: bold;
+      color: green;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+
+    <!-- 🔹 Top Row -->
+    <section class="flex top-header">
+
+      <!-- Logo -->
+      <a href="home.html" class="logo">Education.</a>
+
+      <!-- Right Side (Search + Icons) -->
+      <div class="right-section">
+
+        <!-- Search -->
+        <form action="" method="post" class="search-form" onsubmit="return false;">
+          <input type="text" id="search-box" placeholder="Search course..." maxlength="100">
+          <button type="submit"><i class="bi bi-search"></i></button>
+        </form>
+
+        <!-- Icons -->
+        <div class="icons">
+          <a href="wishlist.html"><i class="bi bi-heart"></i></a>
+          <a href="addtocart.html"><i class="bi bi-cart3"></i></a>
+          <a href="#" id="profile-icon"><i class="bi bi-person-circle"></i></a>
+          <span id="welcome-message"></span>
+        </div>
+      </div>
+    </section>
+     
+
+    <!-- 🔹 Bottom Row -->
+    <section class="flex bottom-header">
+
+      <!-- Categories Dropdown -->
+      <div class="dropdown">
+        <a href="#">Categories <i class="bi bi-caret-down-fill"></i></a>
+        <div class="dropdown-content">
+          <a href="#" data-category="all">All</a>
+          <a href="#" data-category="Web Development">Web Development</a>
+          <a href="#" data-category="Data Science">Data Science</a>
+          <a href="#" data-category="Design">Design</a>
+          <a href="#" data-category="Business">Business</a>
+        </div>
+      </div>
+
+      <!-- Course Level Dropdown -->
+      <div class="dropdown">
+        <a href="#">Course Level <i class="bi bi-caret-down-fill"></i></a>
+        <div class="dropdown-content">
+          <a href="#" data-level="beginner">Beginner</a>
+          <a href="#" data-level="medium">Medium</a>
+          <a href="#" data-level="advanced">Advanced</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- 🔹 Course Section -->
+  <main>
+    
+    <div class="course-details" id="course"></div>
+  </main>
+
+  <!-- 🔹 Scripts -->
+  <script src="js/script.js"></script>
+  <script>
+    // Profile icon click → Go to login if not logged in
+    document.getElementById("profile-icon").addEventListener("click", () => {
+      let user = JSON.parse(localStorage.getItem("user"));
+      if (!user) {
+        window.location.href = "login.html"; // Not logged in → go to login
+      } else {
+        alert("You are already logged in!");
+      }
+    });
+
+    // On page load, show welcome message if logged in
+    window.onload = function () {
+      let user = JSON.parse(localStorage.getItem("user"));
+      if (user && user.name) {
+        document.getElementById("welcome-message").textContent = "Welcome, " + user.name + "!";
+      }
+    }
+  </script>
+</body>
+
+</html>

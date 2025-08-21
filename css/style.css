@@ -1,0 +1,251 @@
+/* ===========================
+   HEADER STYLES
+=========================== */
+.header {
+  background: #c9d7e6;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Flex utility */
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Top Header */
+.top-header {
+  padding: 12px 20px;
+  border-bottom: 1px solid #bbb;
+}
+
+/* Bottom Header */
+.bottom-header {
+  padding: 10px 20px;
+  background: #73869b;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+/* ===========================
+   DROPDOWN MENU
+=========================== */
+/* Bottom Header */
+.bottom-header {
+  padding: 10px 20px;
+  background: #e4ecf5;
+  display: flex;
+  justify-content:flex-start;   
+  gap: 30px;                 /* Space between dropdowns */
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  border: 1px solid #aaa;     /* Border around dropdown */
+  border-radius: 6px;
+  background: #fff;
+}
+
+.dropdown > a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  padding: 8px 15px;
+  display: inline-block;
+}
+
+/* Dropdown Content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 180px;
+  border-radius: 6px;
+  border: 1px solid #ccc;   /* Border around content */
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.search-form button {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ===========================
+   ICONS
+=========================== */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.icons a {
+  color: #333;
+  text-decoration: none;
+}
+
+.icons a:hover {
+  color: green;
+}
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hero p {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.hero button {
+  background: #007bff;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+
+/* ===========================
+   COURSE CARDS (GRID)
+=========================== */
+.course-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.course-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* ===========================
+   COURSE DETAIL PAGE
+=========================== */
+.course-detail-page {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+video {
+  display: block;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 700px;
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+.progress-container {
+  background: #e0e0e0;
+  border-radius: 25px;
+  overflow: hidden;
+  height: 20px;
+  margin: 10px 0;
+}
+
+#progress-bar {
+  height: 20px;
+  background: #28a745;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ===========================
+   LESSON ITEMS
+=========================== */
+.lesson-item {
+  cursor: pointer;
+  padding: 8px;
+  margin: 5px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.lesson-item:hover {
+  background: #f8f9fa;
+}
